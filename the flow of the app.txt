@@ -1,0 +1,54 @@
+ROOMSYNC is more than just a calendar—it’s your digital assistant for keeping the campus running smoothly. It handles the complicated logic of matching teachers to rooms and students, so you can spend less time solving puzzles and more time managing your team.
+Here is your friendly, step-by-step guide to mastering the system:
+1. Stepping into the Command Center (Secure Login)
+Since you’re managing sensitive campus data, ROOMSYNC starts with a secure entry point.
+
+Sign In: Open the app and enter your Admin ID and Security Key.
+
+Need a hand? If you ever get locked out, don’t panic. Click "Forgot Security Key?" and we’ll send a secure reset link directly to the head administrator’s email so you can get back to business.
+2. Building Your Campus Foundation (The Database)
+Before the app can work its magic, it needs to know your resources. Head to the Database tab in the sidebar.
+
+Adding one by one: Use the "New Entry" button to manually add a room, a professor, or a subject.
+
+Bulk Import (The Shortcut): If you have a list in Excel, use the Upload icon to import a CSV file. ROOMSYNC will instantly build your lists for you.
+
+3. Real-Time Pulse Check (The ROOMSYNC Dashboard)
+The Home page is your "live view" of the GRC.
+
+The ROOMSYNC: At a glance, you’ll see cards showing how many teachers are free right now, which rooms are open, and how many classes are left to schedule.
+
+Who’s Busy?: Check the "Available Rooms" and "Available Teachers" lists. Green chips mean they are free right now; Red chips mean they are currently in a class based on the actual clock.
+
+The Weekly Grid: Pick a student Section (like BSIT 3-A) from the dropdown to see their entire week mapped out.
+4. Fixing Clashes with AI (Conflict Resolution)
+Mistakes happen—like booking two professors in the same room at the same time. ROOMSYNC is designed to catch these automatically.
+
+Red Alerts: If you see a class highlighted in Red on the dashboard, it means there is a scheduling conflict.
+
+The AI Fix: Head to Database > Schedules and click "Resolve Conflicts." Tap "Fix with AI" on any problem class. The system will search for a free slot where the room, the teacher, and the students are all available, and then let you apply the fix with a single click.
+5. Finding Anything Instantly (Universal Search)
+Don’t waste time digging through menus.
+
+Tap the Search icon in the top bar.
+
+Type a name, a room number, or a section. ROOMSYNC will show you their exact schedule and current location in seconds.
+6. Keeping Things Current (Settings)
+When a new semester rolls around, go to the Settings tab.
+
+Academic Term: Change the label to the current year or semester (e.g., "Semester 1, 2026").
+
+Security Upgrades: You can update your key here or turn on Two-Factor Authentication for extra peace of mind.
+
+Seasonal Cleaning: Ready for a brand-new year? Use the "Wipe Everything" button in the Database tab to clear out the old logs and start fresh.
+The ROOMSYNC Flow
+1.
+Populate: Add your teachers, rooms, and subjects.
+2.
+Organize: Create or import your schedules.
+3.
+Monitor: Check the live dashboard for daily availability.
+4.
+Resolve: Use the AI to iron out any red-highlighted conflicts.
+5.
+Maintain: Keep your settings updated as the school year progresses.
